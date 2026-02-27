@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join - Student Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span>Student Hub</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="join.html" class="active">Join</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    
+    <!-- PAGE HEADER -->
+    <section class="section">
+      <div class="container text-center">
+        <h1>Join Student Hub</h1>
+        <p>Become part of our learning community! Fill out the registration form below to get started on your learning journey.</p>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section class="section">
+      <div class="container">
+        <div class="form-container">
+          <h2 class="text-center mb-6">Registration Form</h2>
+          
+          <form method="GET" action="join.html">
+            
+            <!-- HIDDEN INPUT -->
+            <input type="hidden" name="source" value="studenthub">
+
+            <!-- PERSONAL INFORMATION -->
+            <fieldset>
+              <legend>Personal Information</legend>
+              
+              <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autofocus required>
+                </div>
+
+                <div class="form-group">
+                  <label for="password">Password *</label>
+                  <input type="password" id="password" name="password" placeholder="Create a password" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="age">Age *</label>
+                  <input type="number" id="age" name="age" min="12" max="16" placeholder="Your age" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="student-id">Student ID</label>
+                  <input type="text" id="student-id" name="student-id" value="STU-2026-001" readonly>
+                </div>
+              </div>
+
+            </fieldset>
+
+            <!-- PREFERENCES -->
+            <fieldset>
+              <legend>Learning Preferences</legend>
+              
+              <div class="form-group">
+                <label>Choose Your Track *</label>
+                <div class="radio-group">
+                  <div class="radio-item">
+                    <input type="radio" id="track-html" name="track" value="html" checked>
+                    <label for="track-html">HTML - Learn the structure of web pages</label>
+                  </div>
+                  <div class="radio-item">
+                    <input type="radio" id="track-css" name="track" value="css">
+                    <label for="track-css">CSS - Master styling and design</label>
+                  </div>
+                  <div class="radio-item">
+                    <input type="radio" id="track-projects" name="track" value="projects">
+                    <label for="track-projects">Projects - Build real-world applications</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Select Your Interests (check all that apply)</label>
+                <div class="checkbox-group">
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="interest-design" name="interests" value="design">
+                    <label for="interest-design">Design - Creating beautiful interfaces</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="interest-coding" name="interests" value="coding" checked>
+                    <label for="interest-coding">Coding - Writing clean code</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="interest-teamwork" name="interests" value="teamwork">
+                    <label for="interest-teamwork">Teamwork - Collaborating with others</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="interest-games" name="interests" value="games">
+                    <label for="interest-games">Games - Building interactive experiences</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="skill-level">Current Skill Level: <span id="skill-value">5</span>/10</label>
+                <input type="range" id="skill-level" name="skill-level" min="1" max="10" value="5" 
+                       oninput="document.getElementById('skill-value').textContent = this.value">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="theme-color">Favorite Theme Color</label>
+                  <input type="color" id="theme-color" name="theme-color" value="#5b4fff">
+                </div>
+
+                <div class="form-group">
+                  <label for="approval">Teacher Approval</label>
+                  <input type="text" id="approval" name="approval" value="Pending" disabled>
+                </div>
+              </div>
+
+            </fieldset>
+
+            <!-- AVAILABILITY -->
+            <fieldset>
+              <legend>Availability</legend>
+              
+              <div class="form-group">
+                <label>Preferred Days (select all available days)</label>
+                <div class="checkbox-group">
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-saturday" name="days" value="saturday" checked>
+                    <label for="day-saturday">Saturday</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-sunday" name="days" value="sunday" checked>
+                    <label for="day-sunday">Sunday</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-monday" name="days" value="monday">
+                    <label for="day-monday">Monday</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-tuesday" name="days" value="tuesday">
+                    <label for="day-tuesday">Tuesday</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-wednesday" name="days" value="wednesday">
+                    <label for="day-wednesday">Wednesday</label>
+                  </div>
+                  <div class="checkbox-item">
+                    <input type="checkbox" id="day-thursday" name="days" value="thursday">
+                    <label for="day-thursday">Thursday</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="time-preference">Preferred Time Slot</label>
+                <select id="time-preference" name="time-preference" required>
+                  <option value="">-- Select a time --</option>
+                  <option value="morning">Morning (9am - 12pm)</option>
+                  <option value="afternoon">Afternoon (2pm - 5pm)</option>
+                  <option value="evening" selected>Evening (5pm - 8pm)</option>
+                </select>
+              </div>
+
+            </fieldset>
+
+            <!-- AGREEMENT -->
+            <fieldset>
+              <legend>Terms & Conditions</legend>
+              
+              <div class="form-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="agree" name="agree" required>
+                  <label for="agree">I agree to the Student Hub rules and code of conduct *</label>
+                </div>
+              </div>
+
+              <p style="color: var(--text-light); font-size: 0.9rem; margin-top: var(--space-4);">
+                By registering, you agree to participate respectfully, complete assignments on time, and help create a positive learning environment for everyone.
+              </p>
+
+            </fieldset>
+
+            <!-- SUBMIT BUTTONS -->
+            <div class="btn-group">
+              <button type="submit" class="btn btn-primary">Register Now</button>
+              <button type="reset" class="btn btn-secondary">Reset Form</button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY JOIN SECTION -->
+    <section class="section" style="background-color: white;">
+      <div class="container">
+        <h2 class="section-title">Why Join Student Hub?</h2>
+        <div class="grid grid-3">
+          
+          <div class="card">
+            <div class="card-icon">🎓</div>
+            <h3>Expert Guidance</h3>
+            <p>Learn from experienced mentors who are passionate about teaching and helping students succeed.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Supportive Community</h3>
+            <p>Join a friendly community of learners where everyone supports each other's growth and success.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Real Projects</h3>
+            <p>Build actual projects and gain hands-on experience that you can showcase in your portfolio.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        
+        <!-- About Section -->
+        <div class="footer-section">
+          <h3>About Student Hub</h3>
+          <p>Student Hub is a community-driven platform dedicated to helping students learn, grow, and succeed together. We provide resources, schedules, and a supportive environment for all learners.</p>
+          <div class="social-links">
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="YouTube">📹</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-section">
+          <h3>Get in Touch</h3>
+          <ul class="footer-links">
+            <li>📧 hello@studenthub.com</li>
+            <li>📞 (555) 123-4567</li>
+            <li>📍 123 Learning Street, Education City</li>
+            <li>⏰ Mon-Fri: 9am - 5pm</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Student Hub. All rights reserved. Made with ❤️ for students everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#top" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>

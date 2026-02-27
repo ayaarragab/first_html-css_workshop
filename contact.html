@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Student Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span>Student Hub</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    
+    <!-- PAGE HEADER -->
+    <section class="section">
+      <div class="container text-center">
+        <h1>Get In Touch</h1>
+        <p>Have questions or need help? We're here for you! Send us a message and we'll respond as soon as possible.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT CARDS -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-cards">
+          
+          <div class="contact-card">
+            <div class="contact-card-icon">📧</div>
+            <h3>Email Us</h3>
+            <p>hello@studenthub.com</p>
+            <p style="color: var(--text-light); font-size: 0.9rem;">We reply within 24 hours</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📍</div>
+            <h3>Visit Us</h3>
+            <p>123 Learning Street</p>
+            <p>Education City, EC 12345</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">⏰</div>
+            <h3>Office Hours</h3>
+            <p>Monday - Friday</p>
+            <p>9:00 AM - 5:00 PM</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section" style="background-color: white;">
+      <div class="container">
+        <div class="form-container">
+          <h2 class="text-center mb-6">Send Us a Message</h2>
+          
+          <form method="GET" action="contact.html">
+            
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-email">Email Address *</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Topic *</label>
+                <select id="topic" name="topic" required>
+                  <option value="">-- Select a topic --</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="technical">Technical Support</option>
+                  <option value="registration">Registration Help</option>
+                  <option value="resources">Resource Request</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+
+            <div class="btn-group">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-secondary">Clear Form</button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+          
+          <details>
+            <summary>How do I join Student Hub?</summary>
+            <p>Simply fill out the registration form on our <a href="join.html">Join page</a>. Once you submit your information, we'll send you a confirmation email with next steps. It's completely free to join!</p>
+          </details>
+
+          <details>
+            <summary>What age groups can join Student Hub?</summary>
+            <p>Student Hub is designed for students aged 12-16 years old. Our content and teaching methods are specifically tailored to this age group to ensure the best learning experience.</p>
+          </details>
+
+          <details>
+            <summary>Do I need any prior experience to start?</summary>
+            <p>No prior experience is needed! We have resources and tracks for complete beginners. Our beginner-friendly materials will guide you step-by-step through the fundamentals of web development.</p>
+          </details>
+
+          <details>
+            <summary>How much time should I dedicate to learning?</summary>
+            <p>We recommend at least 3-5 hours per week for steady progress. However, you can learn at your own pace. The key is consistency - even 30 minutes daily can lead to great results over time.</p>
+          </details>
+
+          <details>
+            <summary>Can I get help if I'm stuck on something?</summary>
+            <p>Absolutely! You can contact us through this page, join our study groups, or participate in our weekly discussion sessions. Our community is here to support you every step of the way.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP AND INFO -->
+    <section class="section" style="background-color: white;">
+      <div class="container">
+        <h2 class="section-title">Find Us</h2>
+        <div class="grid grid-2">
+          
+          <div class="card">
+            <h3>Location Details</h3>
+            <p><strong>Address:</strong><br>
+            Student Hub Learning Center<br>
+            123 Learning Street<br>
+            Education City, EC 12345</p>
+            
+            <p><strong>Phone:</strong> (555) 123-4567<br>
+            <strong>Email:</strong> hello@studenthub.com</p>
+            
+            <p><strong>Public Transport:</strong><br>
+            Bus lines 5, 12, and 18 stop nearby<br>
+            Metro: Education Station (5 min walk)</p>
+          </div>
+
+          <div class="card">
+            <h3>Additional Information</h3>
+            <p>🅿️ <strong>Parking:</strong> Free parking available in front of the building</p>
+            
+            <p>♿ <strong>Accessibility:</strong> Wheelchair accessible entrance and facilities</p>
+            
+            <p>📶 <strong>Free WiFi:</strong> Available throughout the facility</p>
+            
+            <p>🍎 <strong>Snacks:</strong> Light refreshments provided during study sessions</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        
+        <!-- About Section -->
+        <div class="footer-section">
+          <h3>About Student Hub</h3>
+          <p>Student Hub is a community-driven platform dedicated to helping students learn, grow, and succeed together. We provide resources, schedules, and a supportive environment for all learners.</p>
+          <div class="social-links">
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="YouTube">📹</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-section">
+          <h3>Get in Touch</h3>
+          <ul class="footer-links">
+            <li>📧 hello@studenthub.com</li>
+            <li>📞 (555) 123-4567</li>
+            <li>📍 123 Learning Street, Education City</li>
+            <li>⏰ Mon-Fri: 9am - 5pm</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Student Hub. All rights reserved. Made with ❤️ for students everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#top" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>
