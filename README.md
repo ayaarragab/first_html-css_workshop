@@ -9,3 +9,5 @@
 
   Run `npm run dev` to start the development server.
   
+  ## Deployed Link
+  The website is deployed at [Here](https://ayaarragab.github.io/first_html-css_workshop/).
